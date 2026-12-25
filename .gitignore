@@ -1,0 +1,8 @@
+# Bỏ qua các file bài học khác, môi trường ảo và file nháp trong thư mục chung
+*
+
+# Chỉ theo dõi các file thuộc project Naruto Rasenshuriken Computer Vision
+!.gitignore
+!README.md
+!requirements.txt
+!Buổi 10.py
